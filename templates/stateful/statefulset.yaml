@@ -56,7 +56,7 @@ spec:
           {{- end }}
           resources:
             {{- $cpu_limit := .cpu_limit | default "157m" }}
-            {{- $mem_limit := .mem_limit | default "300Mi" }}
+            {{- $mem_limit := .mem_limit | default "512Mi" }}
             requests:
               cpu: {{ (.cpu_request | default $cpu_limit) | quote }}
               memory: {{ (.mem_request | default $mem_limit) | quote }}
